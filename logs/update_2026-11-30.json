@@ -1,8 +1,22 @@
 {
   "date": "2026-11-30",
-  "products_added": [],
+  "products_added": [
+    "Ming-Image-0.2-Design-ConvRot-INT8-ComfyUI",
+    "FLUX.3-Image-Klein-GGUF",
+    "SANA-Video-LiteRT-NPU",
+    "Drama-3-KoEn-Final7625-GGUF",
+    "Reverb-TTS-narrateur",
+    "ZONOS3-Mini"
+  ],
   "major_updated": [],
-  "glossary_added": [],
+  "glossary_added": [
+    "Ming-Image-0.2-Design-ConvRot-INT8-ComfyUI",
+    "FLUX.3-Image-Klein-GGUF",
+    "SANA-Video-LiteRT-NPU",
+    "Drama-3-KoEn-Final7625-GGUF",
+    "Reverb-TTS-narrateur",
+    "ZONOS3-Mini"
+  ],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
