@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-02",
+  "products_added": [
+    "GLM-Image",
+    "Ming-Image-0.2-Design",
+    "SnapRef-Moss-PRE1",
+    "h3_ref_char_replace_v1",
+    "Friends-POV-H3-LoRA",
+    "omnivoice-fa-mana-GGUF",
+    "Qwen3-TTS-12Hz-1.7B-Korean-minjoon",
+    "gigaam-multilingual-v2-e2e-rnnt-gguf",
+    "ufakzeka-kulak",
+    "folio-dutch-book-ocr",
+    "folio-dutch-newspaper-ocr"
+  ],
+  "major_updated": [],
+  "glossary_added": [
+    "GLM-Image",
+    "Ming-Image-0.2-Design",
+    "SnapRef-Moss-PRE1",
+    "h3_ref_char_replace_v1",
+    "Friends-POV-H3-LoRA",
+    "omnivoice-fa-mana-GGUF",
+    "Qwen3-TTS-12Hz-1.7B-Korean-minjoon",
+    "gigaam-multilingual-v2-e2e-rnnt-gguf",
+    "ufakzeka-kulak",
+    "folio-dutch-book-ocr",
+    "folio-dutch-newspaper-ocr"
+  ],
+  "products_ko_enriched": 0,
+  "glossary_ko_enriched": 0,
+  "errors": []
+}
