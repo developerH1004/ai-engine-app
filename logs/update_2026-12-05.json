@@ -1,24 +1,8 @@
 {
   "date": "2026-12-05",
-  "products_added": [
-    "tiny-kandinsky-imagesr-modular",
-    "spero-1",
-    "SmallBE_TTS_Advanced",
-    "yappy-0.1-beta",
-    "PhyTable2HTML",
-    "COMO-Visual",
-    "YuE2-RS-Finetunes"
-  ],
+  "products_added": [],
   "major_updated": [],
-  "glossary_added": [
-    "tiny-kandinsky-imagesr-modular",
-    "spero-1",
-    "SmallBE_TTS_Advanced",
-    "yappy-0.1-beta",
-    "PhyTable2HTML",
-    "COMO-Visual",
-    "YuE2-RS-Finetunes"
-  ],
+  "glossary_added": [],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
