@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-05",
+  "products_added": [
+    "NSFW-gen-v2",
+    "LTX-2.5-uncensored-v1.1-FPpower",
+    "Irodori-TTS-v4.1-Small-MF-Yomi-GGUF",
+    "VoxCPM2-tuiai-GGUF",
+    "chatterbox-multilingual-gguf",
+    "openramble-voice-v3-gguf",
+    "PaddleOCR-VL-1.8-GGUF",
+    "mitra-sanskrit-ocr-gguf",
+    "mitra-sanskrit-ocr",
+    "folio-finland-swedish-newspaper-ocr",
+    "ace-step-1.5-gguf"
+  ],
+  "major_updated": [],
+  "glossary_added": [
+    "NSFW-gen-v2",
+    "LTX-2.5-uncensored-v1.1-FPpower",
+    "Irodori-TTS-v4.1-Small-MF-Yomi-GGUF",
+    "VoxCPM2-tuiai-GGUF",
+    "chatterbox-multilingual-gguf",
+    "openramble-voice-v3-gguf",
+    "PaddleOCR-VL-1.8-GGUF",
+    "mitra-sanskrit-ocr-gguf",
+    "mitra-sanskrit-ocr",
+    "folio-finland-swedish-newspaper-ocr",
+    "ace-step-1.5-gguf"
+  ],
+  "products_ko_enriched": 0,
+  "glossary_ko_enriched": 0,
+  "errors": []
+}
