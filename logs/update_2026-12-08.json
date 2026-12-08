@@ -1,26 +1,8 @@
 {
   "date": "2026-12-08",
-  "products_added": [
-    "UNSENSORED",
-    "web2n-flux3-klein-lora",
-    "vect0r_style_wan_v2-lora",
-    "Durox-1.0",
-    "voxtream3",
-    "Unlimited-Vector-GGUF",
-    "tax-invoice-captcha-ocr",
-    "Magenta-RealTime-2-GGUF-quantized"
-  ],
+  "products_added": [],
   "major_updated": [],
-  "glossary_added": [
-    "UNSENSORED",
-    "web2n-flux3-klein-lora",
-    "vect0r_style_wan_v2-lora",
-    "Durox-1.0",
-    "voxtream3",
-    "Unlimited-Vector-GGUF",
-    "tax-invoice-captcha-ocr",
-    "Magenta-RealTime-2-GGUF-quantized"
-  ],
+  "glossary_added": [],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
