@@ -1,8 +1,30 @@
 {
   "date": "2026-12-08",
-  "products_added": [],
+  "products_added": [
+    "qwen21-nsfw-loras",
+    "MiniMax-H3-Uncensored-Q4_K_M",
+    "Wan2.2-TI2V-5B-Q4_K_M",
+    "Helio-MiniMax-H3-Ultra",
+    "drama-3-thai",
+    "qwen3-tts-0.6b-q8q4-v1",
+    "anima-tagger",
+    "ohmyshot-paddleocr-vl-1.8-mlx",
+    "YuE2-3B-Ruach_Studio-IRA-Merge",
+    "stable-audio-3-small-mlx-int8"
+  ],
   "major_updated": [],
-  "glossary_added": [],
+  "glossary_added": [
+    "qwen21-nsfw-loras",
+    "MiniMax-H3-Uncensored-Q4_K_M",
+    "Wan2.2-TI2V-5B-Q4_K_M",
+    "Helio-MiniMax-H3-Ultra",
+    "drama-3-thai",
+    "qwen3-tts-0.6b-q8q4-v1",
+    "anima-tagger",
+    "ohmyshot-paddleocr-vl-1.8-mlx",
+    "YuE2-3B-Ruach_Studio-IRA-Merge",
+    "stable-audio-3-small-mlx-int8"
+  ],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
