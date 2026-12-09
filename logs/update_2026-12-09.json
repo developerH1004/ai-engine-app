@@ -1,8 +1,30 @@
 {
   "date": "2026-12-09",
-  "products_added": [],
+  "products_added": [
+    "flux.1dev-abliterated-gguf",
+    "Qwen-Image-2.1-Uncensored-Abenzerps-GGUF",
+    "MiniMax-H3-Hybrid-sweetsmile-LoRA",
+    "LynnReal-Omni-2-base",
+    "Irodori-TTS-v5-Small-GGUF",
+    "komz-tts-max-v1-GGUF",
+    "drama-3-thai-anygpu",
+    "PP-OCRv6-small",
+    "MOSS-SoundEffect-v2.0-lut8",
+    "stable-audio-3-medium-mlx-int8"
+  ],
   "major_updated": [],
-  "glossary_added": [],
+  "glossary_added": [
+    "flux.1dev-abliterated-gguf",
+    "Qwen-Image-2.1-Uncensored-Abenzerps-GGUF",
+    "MiniMax-H3-Hybrid-sweetsmile-LoRA",
+    "LynnReal-Omni-2-base",
+    "Irodori-TTS-v5-Small-GGUF",
+    "komz-tts-max-v1-GGUF",
+    "drama-3-thai-anygpu",
+    "PP-OCRv6-small",
+    "MOSS-SoundEffect-v2.0-lut8",
+    "stable-audio-3-medium-mlx-int8"
+  ],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
