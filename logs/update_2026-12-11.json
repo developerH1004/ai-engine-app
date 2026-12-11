@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-11",
+  "products_added": [
+    "Qwen3-VL-32B-FP8-STR",
+    "ABINet-Synth-STR"
+  ],
+  "major_updated": [],
+  "glossary_added": [
+    "Qwen3-VL-32B-FP8-STR",
+    "ABINet-Synth-STR"
+  ],
+  "products_ko_enriched": 0,
+  "glossary_ko_enriched": 0,
+  "errors": []
+}
