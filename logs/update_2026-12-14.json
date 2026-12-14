@@ -1,8 +1,20 @@
 {
   "date": "2026-12-14",
-  "products_added": [],
+  "products_added": [
+    "ideogram-4.6-qnn-8elite-gen5",
+    "ifCaption-9B",
+    "haarlem-1675-line-ocr",
+    "YuE2-RS-FTW-4.6B_v2",
+    "ACE-Music-V1-Flash-BF16-comfyui"
+  ],
   "major_updated": [],
-  "glossary_added": [],
+  "glossary_added": [
+    "ideogram-4.6-qnn-8elite-gen5",
+    "ifCaption-9B",
+    "haarlem-1675-line-ocr",
+    "YuE2-RS-FTW-4.6B_v2",
+    "ACE-Music-V1-Flash-BF16-comfyui"
+  ],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
