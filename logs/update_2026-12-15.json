@@ -1,8 +1,26 @@
 {
   "date": "2026-12-15",
-  "products_added": [],
+  "products_added": [
+    "minimax-h3-turbo-shrink",
+    "sulphur-2-distilled-gguf",
+    "LTX-2.5-MLX-8bit",
+    "Reverb-TTS-GGUF",
+    "phonon-31m-en-GGUF",
+    "bhed",
+    "Sax-O-Matic",
+    "ACE-Music-V1-Flash-Comfy"
+  ],
   "major_updated": [],
-  "glossary_added": [],
+  "glossary_added": [
+    "minimax-h3-turbo-shrink",
+    "sulphur-2-distilled-gguf",
+    "LTX-2.5-MLX-8bit",
+    "Reverb-TTS-GGUF",
+    "phonon-31m-en-GGUF",
+    "bhed",
+    "Sax-O-Matic",
+    "ACE-Music-V1-Flash-Comfy"
+  ],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
