@@ -1,8 +1,26 @@
 {
   "date": "2026-12-16",
-  "products_added": [],
+  "products_added": [
+    "SanSan_character",
+    "ostris_mgit_preview",
+    "eight-voices-zh-en",
+    "f5-tts-hyw",
+    "caramel-2",
+    "bangla-whisper-medium-omikhan-gguf",
+    "Confucius4-R2T2-0.6B-GGUF",
+    "Mula_MyanmarSong_v2.0"
+  ],
   "major_updated": [],
-  "glossary_added": [],
+  "glossary_added": [
+    "SanSan_character",
+    "ostris_mgit_preview",
+    "eight-voices-zh-en",
+    "f5-tts-hyw",
+    "caramel-2",
+    "bangla-whisper-medium-omikhan-gguf",
+    "Confucius4-R2T2-0.6B-GGUF",
+    "Mula_MyanmarSong_v2.0"
+  ],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
