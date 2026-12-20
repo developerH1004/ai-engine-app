@@ -1,8 +1,24 @@
 {
   "date": "2026-12-20",
-  "products_added": [],
+  "products_added": [
+    "Wan2.2-T2V-14B-4070Ti-Weight-Space-Programming",
+    "SLORA-MAX",
+    "bschoolCat-Video",
+    "Irodori-TTS-v5-PDD2-w384-48k-GGUF",
+    "chibi-tts",
+    "ACE-Step-1.5-turbo-dit-4bit-conditions",
+    "ace_music_v1_flash_diffusers"
+  ],
   "major_updated": [],
-  "glossary_added": [],
+  "glossary_added": [
+    "Wan2.2-T2V-14B-4070Ti-Weight-Space-Programming",
+    "SLORA-MAX",
+    "bschoolCat-Video",
+    "Irodori-TTS-v5-PDD2-w384-48k-GGUF",
+    "chibi-tts",
+    "ACE-Step-1.5-turbo-dit-4bit-conditions",
+    "ace_music_v1_flash_diffusers"
+  ],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
