@@ -1,8 +1,18 @@
 {
   "date": "2026-12-21",
-  "products_added": [],
+  "products_added": [
+    "Kokkoro-82M",
+    "chibi-tts-professor-c",
+    "ZONOS3-Mini-zac-q8-GGUF",
+    "sakhiya-2"
+  ],
   "major_updated": [],
-  "glossary_added": [],
+  "glossary_added": [
+    "Kokkoro-82M",
+    "chibi-tts-professor-c",
+    "ZONOS3-Mini-zac-q8-GGUF",
+    "sakhiya-2"
+  ],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
