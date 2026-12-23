@@ -1,8 +1,20 @@
 {
   "date": "2026-12-23",
-  "products_added": [],
+  "products_added": [
+    "phonon-40m-es-noa",
+    "ZONOS3-Small-nvfp4",
+    "silnest-asr-models",
+    "meetara-rhythm-gguf",
+    "yue2-gguf"
+  ],
   "major_updated": [],
-  "glossary_added": [],
+  "glossary_added": [
+    "phonon-40m-es-noa",
+    "ZONOS3-Small-nvfp4",
+    "silnest-asr-models",
+    "meetara-rhythm-gguf",
+    "yue2-gguf"
+  ],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
