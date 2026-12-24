@@ -1,8 +1,30 @@
 {
   "date": "2026-12-24",
-  "products_added": [],
+  "products_added": [
+    "PixArt-XL-2-1024-MS-ConvRot",
+    "ernie-image-turbo-mflux-q8",
+    "minimax-h3-pixel-art-lora",
+    "pokka-GGUF",
+    "hayai-ocr-v2.7-supernova-zh",
+    "trocr-small-tibetan-ocr-khyentsewangpo-karmapa8",
+    "trocr-base-tibetan-ocr-khyentsewangpo-karmapa8",
+    "trocr-small-tibetan-ocr-drutsa-betsug",
+    "trocr-base-tibetan-ocr-drutsa-betsug",
+    "SFX-Forge-78M-DiT"
+  ],
   "major_updated": [],
-  "glossary_added": [],
+  "glossary_added": [
+    "PixArt-XL-2-1024-MS-ConvRot",
+    "ernie-image-turbo-mflux-q8",
+    "minimax-h3-pixel-art-lora",
+    "pokka-GGUF",
+    "hayai-ocr-v2.7-supernova-zh",
+    "trocr-small-tibetan-ocr-khyentsewangpo-karmapa8",
+    "trocr-base-tibetan-ocr-khyentsewangpo-karmapa8",
+    "trocr-small-tibetan-ocr-drutsa-betsug",
+    "trocr-base-tibetan-ocr-drutsa-betsug",
+    "SFX-Forge-78M-DiT"
+  ],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
