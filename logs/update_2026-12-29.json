@@ -1,26 +1,8 @@
 {
   "date": "2026-12-29",
-  "products_added": [
-    "WVY-Director-v2",
-    "WVY-Director-v1",
-    "See-Attn",
-    "SIRAG-Arabic-OCR",
-    "YuE2-RS-FTW-4.6B_v2-Comfy",
-    "ACE-Step-1.5-25Hz-LM-4B",
-    "ACE-Music-V1-Flash-MLX-fp16",
-    "ACE-Music-V1-Flash-FP16-MLX-4bit"
-  ],
+  "products_added": [],
   "major_updated": [],
-  "glossary_added": [
-    "WVY-Director-v2",
-    "WVY-Director-v1",
-    "See-Attn",
-    "SIRAG-Arabic-OCR",
-    "YuE2-RS-FTW-4.6B_v2-Comfy",
-    "ACE-Step-1.5-25Hz-LM-4B",
-    "ACE-Music-V1-Flash-MLX-fp16",
-    "ACE-Music-V1-Flash-FP16-MLX-4bit"
-  ],
+  "glossary_added": [],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
