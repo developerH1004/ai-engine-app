@@ -1,8 +1,20 @@
 {
   "date": "2026-12-29",
-  "products_added": [],
+  "products_added": [
+    "NextGAN-Models",
+    "pi-H3-nunchaku-lite-int4",
+    "pi-H3-nunchaku-lite-nvfp4",
+    "platelite",
+    "git-gguf"
+  ],
   "major_updated": [],
-  "glossary_added": [],
+  "glossary_added": [
+    "NextGAN-Models",
+    "pi-H3-nunchaku-lite-int4",
+    "pi-H3-nunchaku-lite-nvfp4",
+    "platelite",
+    "git-gguf"
+  ],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
