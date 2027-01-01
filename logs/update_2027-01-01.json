@@ -1,12 +1,8 @@
 {
   "date": "2027-01-01",
-  "products_added": [
-    "saivan-tts-1.5b"
-  ],
+  "products_added": [],
   "major_updated": [],
-  "glossary_added": [
-    "saivan-tts-1.5b"
-  ],
+  "glossary_added": [],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
