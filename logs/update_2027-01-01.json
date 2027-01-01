@@ -1,8 +1,16 @@
 {
   "date": "2027-01-01",
-  "products_added": [],
+  "products_added": [
+    "Searing_Krea-2_NSFW",
+    "ACE-Step-1.5-XL-Turbo-WarpBit-7.35b-GGUF",
+    "MidiMus-GPT-v2"
+  ],
   "major_updated": [],
-  "glossary_added": [],
+  "glossary_added": [
+    "Searing_Krea-2_NSFW",
+    "ACE-Step-1.5-XL-Turbo-WarpBit-7.35b-GGUF",
+    "MidiMus-GPT-v2"
+  ],
   "products_ko_enriched": 0,
   "glossary_ko_enriched": 0,
   "errors": []
